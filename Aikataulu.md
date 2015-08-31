@@ -5,7 +5,7 @@
     * Aihe päätetty ja ilmoitettu ohjaajille. 
     * Dokumentaatio: Määrittelydokumentti valmis. 
     * Viikkoraportti numero 1: Kirjoitettu ensimmäinen viikkoraportti (ks. [Palautukset](Palautukset))
-    * Versionhallinta: Alustettu versionhallinta (esim. Github). Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään! Salli issuet vertaisarviointia varten, katso [Issuesin luonnin salliminen repoon](Issuesin-luonnin-salliminen-repoon)
+    * Versionhallinta: Alustettu versionhallinta (esim. Github). Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään! Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
     * Rekisteröidytty labtooliin: [http://tiralabtool.herokuapp.com/register](http://tiralabtool.herokuapp.com/register)
 
 # Viikko 2:
@@ -19,7 +19,7 @@
 # Viikko 3:
 
 * Ensimmäiset vertaisarvioinnit jaetaan
-* Salli issuet vertaisarviointia varten, katso [Issuesin luonnin salliminen repoon](Issuesin-luonnin-salliminen-repoon)
+* Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
 
 * Palautus 3:
     * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc.
