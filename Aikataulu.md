@@ -1,0 +1,74 @@
+# Viikko 1:
+* Aiheen sopiminen ohjaajan kanssa 
+
+* Palautus 1:
+    * Aihe päätetty ja ilmoitettu ohjaajille. 
+    * Dokumentaatio: Määrittelydokumentti valmis. 
+    * Viikkoraportti numero 1: Kirjoitettu ensimmäinen viikkoraportti (ks. [Palautukset](Palautukset))
+    * Versionhallinta: Alustettu versionhallinta (esim. Github). Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään! Salli issuet vertaisarviointia varten, katso [Issuesin luonnin salliminen repoon](Issuesin-luonnin-salliminen-repoon)
+    * Rekisteröidytty labtooliin: [http://tiralabtool.herokuapp.com/register](http://tiralabtool.herokuapp.com/register)
+
+# Viikko 2:
+
+* Palautus 2:
+    * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc.
+    * Viikkoraportti numero 2: ks. [Palautukset](Palautukset)
+    * Ohjelma: Aloitettu ydinalueen toteutus javan valmista kalustoa käyttäen.
+    * Testaus: Koodin *kattava* testaus. Suosittelemme lämpimästi Junit-testausta, tämä helpottaa omaa työtä ja ongelmien selvittämistä.
+
+# Viikko 3:
+
+* Ensimmäiset vertaisarvioinnit jaetaan
+* Salli issuet vertaisarviointia varten, katso [Issuesin luonnin salliminen repoon](Issuesin-luonnin-salliminen-repoon)
+
+* Palautus 3:
+    * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc.
+    * Viikkoraportti numero 3
+    * Ohjelma: Ydinalue valmis, aloitettu omien tietorakenteiden toteutus.
+    * Testaus: Koodin *kattava* JUnit (tai vastaava) testaus.
+
+# Viikko 4:
+
+* Palautus 4:
+    * Vertaisarviointi tehtynä
+    * Dokumentaatio: 100% kattava JavaDoc. Aloitettu toteutus- ja testausdokumentaatio.
+    * Viikkoraportti numero 4
+    * Ohjelma: Tietorakenteiden toteutus suurinpiirtein valmiina.
+    * Testaus: Koodin *kattava* JUnit (tai vastaava) testaus.  Aloitettu suorituskykytestaus.
+ 
+# Viikko 5:
+* Ma-To: "Ohjausta verkossa ja laitoksella"
+* Toiset vertaisarvioinnit jaetaan
+* Demotilaisuus
+
+* Palautus 5:
+   * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc. Lähes valmiit dokumentit. Toteutus- ja testausdokumentaatio.
+   * Viikkoraportti numero 5
+   * Ohjelma: Kaikki tietorakenteet ja algoritmit toteutettu itse. 
+   * Testaus: Koodin *kattava* JUnit (tai vastaava) testaus. Suorituskykytestaus lähes valmis.
+
+# Viikko 6:
+* Ma-To: "Ohjausta verkossa ja laitoksella"
+* Työn loppuhiontaa
+* LOPULLINEN PALAUTUS
+
+* Palautus 6:
+
+# LOPULLINEN PALAUTUS
+* Dokumentaatio: 
+    * 100% kattava JavaDoc (tai muu ohjaajan kanssa sovittu kommentointi)
+    * Valmiit dokumentit:
+         * Määrittelydokumentti (ei tarvitse päivittää alkuperäisestä)
+         * Toteutusdokumentti
+         * Testausdokumentti
+         * Viikkoraportit
+         * Käyttöohje
+
+* Ohjelma: 
+    * Kaikki tietorakenteet ja algoritmit toteutettu itse. 
+    * Työ valmis ja hiottu mahdollisimman nopeaksi ja helposti jatkokehitettäväksi.
+
+* Testaus: 
+    * Koodin *kattava* JUnit (tai vastaava) testaus
+    * Dokumentoitu koodin testaus. 
+    * Graafinen esitys aikavaativuuksien toteutumisesta empiirisen testauksen perusteella.
