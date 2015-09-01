@@ -1,8 +1,8 @@
 # Tietorakenteiden harjoitustyö syksy 2015 periodi 1
 
-## Ohjaajan sähköpostiosoite
+## Ohjaaja
 
-* kumikumi at cs.helsinki.fi
+* Mikko Kumara (kumikumi at cs.helsinki.fi, kumikumi @ IRCNet)
 
 ## IRC
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
