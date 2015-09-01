@@ -11,7 +11,7 @@
 # Viikko 2:
 
 * Palautus 2:
-    * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc.
+    * Dokumentaatio: Kirjoitetusta koodista kattava JavaDoc.
     * Viikkoraportti numero 2: ks. [Palautukset](Palautukset)
     * Ohjelma: Aloitettu ydinalueen toteutus javan valmista kalustoa käyttäen.
     * Testaus: Koodin *kattava* testaus. Suosittelemme lämpimästi Junit-testausta, tämä helpottaa omaa työtä ja ongelmien selvittämistä.
