@@ -5,7 +5,7 @@
     * Aihe päätetty ja ilmoitettu ohjaajille. 
     * Dokumentaatio: Määrittelydokumentti valmis. 
     * Viikkoraportti numero 1: Kirjoitettu ensimmäinen viikkoraportti (ks. [Palautukset](Palautukset))
-    * Versionhallinta: Alustettu versionhallinta (esim. Github). Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään! Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
+    * Versionhallinta: Alustettu versionhallinta (esim. Github). Voit tehdä repositorion kokonaan itse tai forkata valmiin Tiralabra-repon, joka löytyy osoitteesta https://github.com/TiraLabra/TiraLabra . Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään! Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
     * Rekisteröidytty labtooliin: [http://tiralabtool.herokuapp.com/register](http://tiralabtool.herokuapp.com/register)
 
 # Viikko 2:
