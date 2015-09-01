@@ -1,7 +1,7 @@
 # Viikko 1:
 * Aiheen sopiminen ohjaajan kanssa 
 
-* Palautus 1:
+* Palautus 1: sunnuntai 6.9. klo 23:59
     * Aihe päätetty ja ilmoitettu ohjaajille. 
     * Dokumentaatio: Määrittelydokumentti valmis. 
     * Viikkoraportti numero 1: Kirjoitettu ensimmäinen viikkoraportti (ks. [Palautukset](Palautukset))
@@ -10,7 +10,7 @@
 
 # Viikko 2:
 
-* Palautus 2:
+* Palautus 2: torstai 10.9. klo 23:59
     * Dokumentaatio: Kirjoitetusta koodista kattava JavaDoc.
     * Viikkoraportti numero 2: ks. [Palautukset](Palautukset)
     * Ohjelma: Aloitettu ydinalueen toteutus javan valmista kalustoa käyttäen.
@@ -21,7 +21,7 @@
 * Ensimmäiset vertaisarvioinnit jaetaan
 * Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
 
-* Palautus 3:
+* Palautus 3: torstai 17.9. klo 23:59
     * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc.
     * Viikkoraportti numero 3
     * Ohjelma: Ydinalue valmis, aloitettu omien tietorakenteiden toteutus.
