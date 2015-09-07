@@ -5,6 +5,11 @@
 * Mikko Kumara (kumikumi at cs.helsinki.fi, kumikumi @ IRCNet)
 * Noora Imberg (imberg at cs.helsinki.fi, theeta @ IRCNet)
 
+## Pajaohjaus
+
+* Tiistaisin klo 16
+* Torstaisin klo 13
+
 ## IRC
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 
