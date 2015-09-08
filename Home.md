@@ -7,6 +7,8 @@
 
 ## Pajaohjaus
 
+Järjestetään pajaluokassa B221.
+
 * Tiistaisin klo 16
 * Torstaisin klo 13
 
