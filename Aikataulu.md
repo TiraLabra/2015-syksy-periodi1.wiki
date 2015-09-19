@@ -29,7 +29,7 @@
 
 # Viikko 4:
 
-* Palautus 4:
+* Palautus 4: torstai 24.9 klo 23:59
     * Vertaisarviointi tehtynä
     * Dokumentaatio: 100% kattava JavaDoc. Aloitettu toteutus- ja testausdokumentaatio.
     * Viikkoraportti numero 4
@@ -41,7 +41,7 @@
 * Toiset vertaisarvioinnit jaetaan
 * Demotilaisuus
 
-* Palautus 5:
+* Palautus 5: torstai 1.10. klo 23.59
    * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc. Lähes valmiit dokumentit. Toteutus- ja testausdokumentaatio.
    * Viikkoraportti numero 5
    * Ohjelma: Kaikki tietorakenteet ja algoritmit toteutettu itse. 
