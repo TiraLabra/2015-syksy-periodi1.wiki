@@ -41,15 +41,14 @@
 * Toiset vertaisarvioinnit jaetaan
 
 * Palautus 5: torstai 1.10. klo 23.59
-   * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc. Lähes valmiit dokumentit. Toteutus- ja testausdokumentaatio.
+   * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc. Lähes valmiit dokumentit. Toteutus- ja testausdokumentaatiota kirjoitettu.
    * Viikkoraportti numero 5
    * Ohjelma: Kaikki tietorakenteet ja algoritmit toteutettu itse. 
-   * Testaus: Koodin *kattava* JUnit (tai vastaava) testaus. Suorituskykytestaus lähes valmis.
+   * Testaus: Koodin *kattava* JUnit (tai vastaava) testaus. Suorituskykytestausta tehty.
 
 # Viikko 6:
 * Ma-To: "Ohjausta verkossa ja laitoksella"
 * Työn loppuhiontaa
-* LOPULLINEN PALAUTUS
 
 * Palautus 6:
 
