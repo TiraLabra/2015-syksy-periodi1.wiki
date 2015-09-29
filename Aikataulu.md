@@ -39,7 +39,6 @@
 # Viikko 5:
 * Ma-To: "Ohjausta verkossa ja laitoksella"
 * Toiset vertaisarvioinnit jaetaan
-* Demotilaisuus
 
 * Palautus 5: torstai 1.10. klo 23.59
    * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc. Lähes valmiit dokumentit. Toteutus- ja testausdokumentaatio.
