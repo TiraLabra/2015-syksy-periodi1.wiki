@@ -50,7 +50,13 @@
 * Ma-To: "Ohjausta verkossa ja laitoksella"
 * Työn loppuhiontaa
 
-* Palautus 6:
+* Palautus 6: torstai 8.10. klo 23.59
+    * Vertaisarviointi tehtynä
+    * Dokumentaatio: 
+    * Viikkoraportti numero 6
+    * Ohjelma: 
+    * Testaus: 
+ 
 
 # LOPULLINEN PALAUTUS
 * Dokumentaatio: 
