@@ -52,13 +52,15 @@
 
 * Palautus 6: torstai 8.10. klo 23.59
     * Vertaisarviointi tehtynä
-    * Dokumentaatio: 
+    * Dokumentaatio, ohjelma, testaus: Kaikki edenneet tai projekti valmis
     * Viikkoraportti numero 6
-    * Ohjelma: 
-    * Testaus: 
  
+# Viikko 7:
+* Ma-To: "Ohjausta verkossa ja laitoksella"
 
-# LOPULLINEN PALAUTUS
+* DEMOTILAISUUS pe 16.10. klo 12.15-> huoneessa A218
+
+# LOPULLINEN PALAUTUS su 18.10. klo 23.59
 * Dokumentaatio: 
     * 100% kattava JavaDoc (tai muu ohjaajan kanssa sovittu kommentointi)
     * Valmiit dokumentit:
