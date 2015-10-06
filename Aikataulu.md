@@ -71,6 +71,7 @@
          * Käyttöohje
 
 * Ohjelma: 
+    * Suoritettava ohjelma (esim. jar-tiedosto)
     * Kaikki tietorakenteet ja algoritmit toteutettu itse. 
     * Työ valmis ja hiottu mahdollisimman nopeaksi ja helposti jatkokehitettäväksi.
 
